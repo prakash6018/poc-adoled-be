@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "devices",
+  "info": {
+    "singularName": "device",
+    "pluralName": "devices",
+    "displayName": "Device"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "deviceId": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "ipAddress": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "locationCountry": {
+      "type": "string"
+    },
+    "locationCity": {
+      "type": "string"
+    },
+    "lastSeenAt": {
+      "type": "datetime"
+    }
+  }
+}
+
